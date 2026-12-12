@@ -1,37 +1,47 @@
 # Hi, I'm Narendar Degala 👋
 
-**Computer Science Engineering Graduate | Backend, SQL & Data-Focused Developer**  
-Building reliable backend applications, structured SQL workflows, and data-driven solutions with Java, Spring Boot, MySQL, and Python.
+**Computer Science Engineering Graduate | Backend, Java Full Stack & SQL-Focused Developer**  
+Building reliable backend services, structured relational databases, and data-driven workflows using **Java, Spring Boot, MySQL, and Python**.
 
 - 🎓 **Education:** B.E. in Computer Science and Engineering (2026) — Saveetha Institute of Medical and Technical Sciences
 - 📍 **Location:** Hyderabad, India
-- 🌱 **Currently focusing on:** Business Intelligence, Data Engineering, Spring Boot & REST APIs
-- 💼 **Open to:** Software Engineer / Backend Developer / Data & SQL / QA & Testing roles
-- 📫 **Reach me:** [narendardegala07@gmail.com](mailto:narendardegala07@gmail.com) · [linkedin.com/in/narendar-degala](https://linkedin.com/in/narendar-degala)
+- 🌱 **Currently Focusing On:** Spring Boot REST APIs, Data Engineering & Business Intelligence
+- 💼 **Open To:** Software Engineer · Java Full Stack Developer · Backend Developer · Data & SQL Analyst
+- 📫 **Connect:** [narendardegala07@gmail.com](mailto:narendardegala07@gmail.com) · [LinkedIn](https://linkedin.com/in/narendar-degala)
 
 ---
 
-## 🛠 Tech Stack
+### 🛠 Tech Stack
 
-- **Data & Analytics:** SQL, MySQL, Data Analysis, Data Validation, Data Processing, Data Integrity, Database Management
-- **Programming:** Java, Python, JavaScript
-- **Backend & Frameworks:** Spring Boot, REST APIs, JDBC, Hibernate, CRUD
-- **Testing & QA:** Functional Testing, Debugging, Defect Identification, Root-Cause Analysis, API Testing
-- **Tools:** Git, GitHub, Postman, Eclipse, VS Code
+- **Languages:** Java, Python, SQL, JavaScript
+- **Backend & Web:** Spring Boot, REST APIs, Hibernate / JPA, JDBC, React.js, HTML5, CSS3
+- **Databases & Data Analysis:** MySQL, Relational Schema Design, Data Validation, Data Processing
+- **Testing & Developer Tools:** Postman (API & Payload Testing), Functional & Root-Cause Testing, Git, GitHub, Eclipse, VS Code
 
 ---
 
-## 🚀 Featured Projects
+### 🚀 Featured Projects
 
-| Project | Summary | Tech Stack | Links |
+| Project | Technical Highlights | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **E-Vaccination Management System** | Patient registration, records, and vaccination scheduling with database constraints and input validation to prevent duplicates. | Java, MySQL, JDBC, HTML/CSS | [Add Repo Link](#) |
-| **Online Food Ordering System** | Full-stack ordering platform managing customers, menus, and orders with Spring Boot REST APIs, MySQL, and Postman API testing. | Java, Spring Boot, MySQL, REST APIs, React.js | [Add Repo Link](#) |
-| **Employee Management System** | Employee and organizational record management with CRUD operations, database constraints, and role-based data views. | Java, Spring Boot, Hibernate, MySQL, Postman | [Add Repo Link](#) |
+| **Online Food Ordering System** | Full-stack ordering platform managing customer accounts, menus, and order lifecycles with RESTful APIs, relational MySQL persistence, and end-to-end Postman API test suites. | Java, Spring Boot, MySQL, REST APIs, React.js, Postman | [Repository](https://github.com/narendar2003/Online-Food-Ordering-System) |
+| **Employee Management System** | Backend service for organizational and employee records featuring normalized database constraints, role-based data views, and validated REST endpoints. | Java, Spring Boot, Hibernate, MySQL, Postman | [Repository](https://github.com/narendar2003/Employee-Management-System) |
+| **E-Vaccination Management System** | Patient registration and vaccination scheduling workflow enforcing strict SQL constraints and input validation to eliminate duplicate records. | Java, JDBC, MySQL, HTML/CSS | [Repository](https://github.com/narendar2003/E-Vaccination-Management-System) |
 
 ---
 
-## 💼 Experience & Certifications
+### 💼 Experience
 
-- **Internship:** Java Full Stack Development Intern (Sep 2025 – Dec 2025, Hyderabad) — Developed application features and managed structured MySQL data with Java and Spring Boot; handled SQL queries, input/database/API validation, debugging, root-cause analysis, and Git/GitHub.
-- **Certifications:** Oracle Database SQL Certified Associate (2026), IBM Python 101 for Data Science (2024), IBM Prompt Engineering for Everyone, Accenture Introduction to Technology Apprenticeship (2025), NPTEL Software Testing, NPTEL Internet of Things.
+**Java Full Stack Development Intern** | *Hyderabad, India* (`Sep 2025 – Dec 2025`)
+- Engineered backend application modules and managed structured MySQL schemas using **Java** and **Spring Boot**.
+- Wrote and optimized SQL queries while implementing input, database-level, and API payload validations.
+- Executed functional testing, API verification, debugging, and root-cause analysis across collaborative Git/GitHub workflows.
+
+---
+
+### 📜 Certifications
+
+- **Oracle Database SQL Certified Associate** — Oracle *(2026)*
+- **Introduction to Technology Apprenticeship** — Accenture *(2025)*
+- **Python 101 for Data Science** — IBM *(2024)*
+- **Software Testing** — NPTEL
